@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bryant Elvington's Portfolio — PHYS 220</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #222222;
+            line-height: 1.5;
+        }
+        header {
+            background-color: rgb(150, 0, 0);
+            color: white;
+            text-align: center;
+            padding: 16px 10px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+        header p {
+            margin: 4px 0 0 0;
+            font-size: 14px;
+        }
+        .container {
+            display: flex;
+            align-items: stretch;
+        }
+        nav {
+            width: 195px;
+            flex-shrink: 0;
+            background-color: #dcdcdc;
+            padding: 12px 10px;
+            text-align: center;
+            border-right: 1px solid #bbbbbb;
+            line-height: 26px;
+        }
+        nav p {
+            margin: 14px 0 2px 0;
+        }
+        nav a {
+            color: rgb(130, 0, 0);
+            text-decoration: none;
+            font-size: 14px;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        nav a.nav-heading {
+            color: #111111;
+            font-size: 15px;
+        }
+        .nav-note {
+            font-size: 13px;
+            color: #555555;
+        }
+        section {
+            flex: 1;
+            padding: 20px 28px;
+            max-width: 920px;
+            background-color: white;
+        }
+        section h1 {
+            text-align: center;
+            color: rgb(150, 0, 0);
+            border-bottom: 2px solid #dddddd;
+            padding-bottom: 8px;
+            margin-top: 0;
+        }
+        .assignment-box {
+            border: 1px solid #cccccc;
+            background-color: #fafafa;
+            padding: 15px 18px;
+            margin-top: 20px;
+            border-radius: 4px;
+        }
+        .assignment-box h2 {
+            margin-top: 0;
+            font-size: 19px;
+            color: rgb(150, 0, 0);
+        }
+        .link-row {
+            margin: 10px 0;
+        }
+        .file-btn {
+            display: inline-block;
+            background-color: rgb(150, 0, 0);
+            color: white;
+            text-decoration: none;
+            padding: 5px 10px;
+            margin: 3px 5px 3px 0;
+            border-radius: 3px;
+            font-size: 13px;
+        }
+        .file-btn:hover {
+            background-color: rgb(115, 0, 0);
+        }
+        .file-pill {
+            display: inline-block;
+            background-color: #e6e6e6;
+            color: #222222;
+            padding: 4px 9px;
+            margin: 3px 5px 3px 0;
+            border-radius: 3px;
+            font-size: 13px;
+            border: 1px solid #cccccc;
+        }
+        .plot-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 10px;
+        }
+        .plot-box {
+            flex: 1 1 280px;
+            background-color: white;
+            border: 1px solid #dddddd;
+            padding: 8px;
+            text-align: center;
+        }
+        .plot-box img {
+            max-width: 100%;
+            height: auto;
+        }
+        .caption {
+            font-size: 12px;
+            color: #555555;
+            margin: 6px 0 0 0;
+        }
+        .toggle-btn {
+            margin-top: 10px;
+            padding: 6px 11px;
+            background-color: #444444;
+            color: white;
+            border: none;
+            border-radius: 3px;
+            cursor: pointer;
+            font-size: 13px;
+        }
+        .toggle-btn:hover {
+            background-color: #222222;
+        }
+        .code-box {
+            background-color: #eeeeee;
+            border: 1px solid #cccccc;
+            padding: 10px;
+            overflow-x: auto;
+            font-size: 12.5px;
+            line-height: 1.4;
+            margin-top: 8px;
+        }
+        .slider-box {
+            margin-top: 14px;
+            padding: 12px 14px;
+            background-color: #f0f0f0;
+            border: 1px solid #cccccc;
+            font-size: 14px;
+        }
+        .slider-box input[type="range"] {
+            vertical-align: middle;
+        }
+        footer {
+            background-color: rgb(67, 67, 67);
+            color: white;
+            clear: both;
+            text-align: center;
+            padding: 10px;
+            font-size: 14px;
+        }
+        @media (max-width: 720px) {
+            .container {
+                flex-direction: column;
+            }
+            nav {
+                width: auto;
+                border-right: none;
+                border-bottom: 1px solid #bbbbbb;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Bryant Elvington's Portfolio</h1>
+        <p>Physics 220: Computational Methods for Physics</p>
+    </header>
+
+    <div class="container">
+        <nav>
+            <p><a href="#overview"><b>Overview</b></a></p>
+<p><b><a href="#a1" class="nav-heading">Assignment 1</a></b></p>
+<a href="assignments/a1/assignment1.py" target="_blank">Code (.py)</a> <br />
+<a href="assignments/a1/Assignment_1_PHYS_220.xlsx" target="_blank">Excel (.xlsx)</a> <br />
+<p><b><a href="#a2" class="nav-heading">Assignment 2</a></b></p>
+<a href="assignments/a2/assignment2.py" target="_blank">Code (.py)</a> <br />
+<a href="assignments/a2/assignment2_plot.png" target="_blank">Plot (.png)</a> <br />
+<p><b><a href="#a3" class="nav-heading">Assignment 3</a></b></p>
+<a href="assignments/a3/assignment3.py" target="_blank">Code (.py)</a> <br />
+<p><b><a href="#a4" class="nav-heading">Assignment 4</a></b></p>
+<a href="assignments/a4/assignment4.py" target="_blank">Code (.py)</a> <br />
+<a href="assignments/a4/assignment4_plot.png" target="_blank">Plot (.png)</a> <br />
+<p><b><a href="#a5" class="nav-heading">Assignment 5</a></b></p>
+<a href="assignments/a5/assignment5.py" target="_blank">Code (.py)</a> <br />
+<a href="assignments/a5/Basket Ball Plot of Pos&Vel vs Time.pdf" target="_blank">Basketball Plot (PDF)</a> <br />
+<a href="assignments/a5/Bowling Ball Plot of Pos&Vel vs Time.pdf" target="_blank">Bowling Ball Plot (PDF)</a> <br />
+<a href="assignments/a5/Extra Plot for Acceleration vs Time for BasketBall.pdf" target="_blank">Basketball Accel (PDF)</a> <br />
+<a href="assignments/a5/Extra Plot for Acceleration vs Time for BowlingBall.pdf" target="_blank">Bowling Ball Accel (PDF)</a> <br />
+<p><b><a href="#a6" class="nav-heading">Assignment 6</a></b></p>
+<a href="assignments/a6/assignment6.py" target="_blank">Code (.py)</a> <br />
+<a href="assignments/a6/atmosphere.py" target="_blank">Atmosphere Module (.py)</a> <br />
+<a href="assignments/a6/BasketBall.pdf" target="_blank">Basketball Plot (PDF)</a> <br />
+<a href="assignments/a6/BowlingBall.pdf" target="_blank">Bowling Ball Plot (PDF)</a> <br />
+<p><b><a href="#a7" class="nav-heading">Assignment 7</a></b></p>
+<a href="assignments/a7/assignment7.py" target="_blank">Code (.py)</a> <br />
+<a href="assignments/a7/assignment7_plot.png" target="_blank">Plot (.png)</a> <br />
+<p><b><a href="#a8" class="nav-heading">Assignment 8</a></b></p>
+<a href="assignments/a8/assignment8.html" target="_blank">Notebook (HTML)</a> <br />
+<a href="assignments/a8/assignment8.ipynb" target="_blank">Raw Notebook (.ipynb)</a> <br />
+<a href="assignments/a8/Experimental_Data.xlsx" target="_blank">Excel Data (.xlsx)</a> <br />
+<p><b><a href="#a9" class="nav-heading">Assignment 9</a></b></p>
+<a href="assignments/a9/assignment9.html" target="_blank">Notebook (HTML)</a> <br />
+<a href="assignments/a9/assignment9.ipynb" target="_blank">Raw Notebook (.ipynb)</a> <br />
+<p><b><a href="#final-project" class="nav-heading">Final Project</a></b></p>
+<a href="assignments/final_project/baseline_flight.png" target="_blank">Baseline Flight (.png)</a> <br />
+<a href="assignments/final_project/payload_propellant_sweep.png" target="_blank">Design Sweep (.png)</a> <br />
+<a href="assignments/final_project/rocket_ascent_simulation.py" target="_blank">Code (.py)</a> <br />
+<a href="https://github.com/bryantelvington-design/Assignment10_PHYS_220.git" target="_blank">GitHub Repository</a> <br />
+
+        </nav>
+
+        <section>
+            <div id="overview">
+                <h1>Overview</h1>
+                <p>
+                    Hi, I'm Bryant Elvington, a junior majoring in mechanical engineering at Francis Marion University.
+                    This portfolio is a collection of the computational physics work I put together in Python over the
+                    Fall 2026 semester for <b>PHYS 220: Computational Methods for Physics</b>.
+                </p>
+                <p>
+                    A lot of the problems we run into in engineering and physics don't have clean black and white
+                    solutions once you take into consideration real-world effects like air drag forces, changing atmospheric
+                    density, experimental noise, or uneven terrain. Throughout the semester, I used Python along with
+                    NumPy, Matplotlib, Pandas, and SciPy to build predictive models in Python 3.14 for these kinds of systems.
+                    Starting with basic arrays and plotting sinusoidal waves, then moving into Riemann integration, Euler algorithms,
+                    Monte Carlo simulations, curve fitting, and root finding.
+                </p>
+                <p>
+                    Check out the links on the left to open each weekly assignment's code, Excel spreadsheets,
+                    Jupyter Notebook HTML exports, and plots, or scroll down for a brief summary of each problem.
+                </p>
+            </div>
+
+            
+        <div class="assignment-box" id="a1">
+            <h2>Assignment 1: Variables, Excel & Python Intro</h2>
+            <p>For the first assignment, I got started with using variables and basic libraries in Python (NumPy and Matplotlib) alongside an introductory multi-parameter calculation in Excel.</p>
+            <p class="link-row"><a class="file-btn" href="assignments/a1/assignment1.py" target="_blank">Code (.py)</a> <a class="file-btn" href="assignments/a1/Assignment_1_PHYS_220.xlsx" target="_blank">Excel (.xlsx)</a></p>
+            
+            
+            <button class="toggle-btn" onclick="toggleCode('code_a1', this)">Show Python Code</button>
+<pre id="code_a1" class="code-box" style="display: none;">''' Example Code '''
+
+import numpy as np # Numpy library for math and arrays
+import matplotlib.pyplot as plt # For PLOTTING
+
+x = np.linspace(0, 1, 10)
+y = x**2
+
+plt.plot(x, y, 'b-', lw=4)
+</pre>
+        </div>
+        
+        <div class="assignment-box" id="a2">
+            <h2>Assignment 2: 60 Hz AC Voltage & Sampling Aliasing</h2>
+            <p>This assignment models standard U.S. wall-outlet AC voltage, V(t) = A sin(2*pi*f*t), with an amplitude of 170 V and a frequency of 60 Hz over 0.1 seconds. Plotting 1,001 points cleanly shows all 6 full cycles, while plotting only 10 points (a 90 Hz sampling rate, below the 120 Hz Nyquist limit) causes aliasing and makes the signal look like a 30 Hz triangle wave.</p>
+            <p class="link-row"><a class="file-btn" href="assignments/a2/assignment2.py" target="_blank">Code (.py)</a> <a class="file-btn" href="assignments/a2/assignment2_plot.png" target="_blank">Plot (.png)</a></p>
+            <div class="plot-row"><div class="plot-box"><img src="assignments/a2/assignment2_plot.png" alt="AC Voltage vs. Time: 1,001 points vs. 10 points" /><p class="caption">AC Voltage vs. Time: 1,001 points vs. 10 points</p></div></div>
+            
+            <button class="toggle-btn" onclick="toggleCode('code_a2', this)">Show Python Code</button>
+<pre id="code_a2" class="code-box" style="display: none;">import numpy as np
+import matplotlib.pyplot as plt
+
+t1 = np.linspace(0, 0.1, 1001)  # Array of 1001 time values
+t2 = np.linspace(0, 0.1, 10)    # Array of 10 time values
+
+A = 170                         # Amplitude in Volts
+f = 60                          # Frequency in Hz
+w = 2*(np.pi)*f                 # Angular Velocity (omega)
+
+V_1001 = A * np.sin(w * t1)     # Voltage Calculation (1001 time values)
+V_10 = A * np.sin(w * t2)       # Voltage Calculation (10 time values)
+
+
+plt.figure(figsize=(10,6), dpi=100)
+
+plt.plot(t1,V_1001, "-", linewidth = 2.5, color = [0, .8, 1],\
+            label = '1001 Values')            # 1001 time values  - plot
+            
+plt.plot(t2, V_10, "--o", linewidth = 1.5, color = [1, 0.5, 0],\
+            label = '10 Values')              # 10 time values    - plot
+            
+plt.xlabel ('Time (s)', fontsize =20)
+plt.xticks(np.linspace(0.0, 0.10, 11), fontsize=12)
+plt.xlim (0,0.1)
+
+plt.ylabel ('Voltage (V)', fontsize=20)
+plt.yticks(np.linspace(-200, 200, 17), fontsize=12)                         # found a cleaner way to lay this out online instead of listing each number
+plt.ylim (-200,200)
+
+
+plt.grid(True, alpha=0.4)
+plt.legend(loc='lower center', bbox_to_anchor=(0.5, 1), fontsize=12)  # bbox_to_anchor determines the (x,y) coordinate to place the "lower center" coordinate of the legend while aligning itself from 0 to 1, with 0.5 being half of the graph's width.
+                                                                      # Similarly the y (voltage) location ranging from 0 to 1 (on graph), values <= 1 place it above the graph. Googled this and watched a video to figure out how it worked.
+plt.tight_layout()
+
+plt.savefig('myplot.png', dpi = 300)
+plt.show()
+</pre>
+        </div>
+        
+        <div class="assignment-box" id="a3">
+            <h2>Assignment 3: Riemann Sum Integration (Magnetic Field)</h2>
+            <p>Here I used a midpoint Riemann sum to numerically integrate the Biot-Savart magnetic field 3 cm away from a 10 cm wire carrying 1.5 A of current. Starting from 1 rectangle (16.6715 uT), increasing the step count quickly brings the error down, and by N = 500 steps the field converges to 8.5774 uT.</p>
+            <p class="link-row"><a class="file-btn" href="assignments/a3/assignment3.py" target="_blank">Code (.py)</a></p>
+
+            <div style="background-color: white; border: 1px solid #dddddd; padding: 12px 14px; margin-top: 10px; border-radius: 3px;">
+                <p style="margin: 0 0 8px 0; font-size: 14px;"><b>Program Output (Midpoint Riemann Sum Convergence):</b></p>
+                <table style="width: 100%; max-width: 360px; border-collapse: collapse; font-size: 13.5px;">
+                    <thead>
+                        <tr style="background-color: #eeeeee; text-align: left;">
+                            <th style="border: 1px solid #cccccc; padding: 5px 10px;">Steps (n)</th>
+                            <th style="border: 1px solid #cccccc; padding: 5px 10px;">Magnetic Field B (uT)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td style="border: 1px solid #cccccc; padding: 4px 10px;">1</td><td style="border: 1px solid #cccccc; padding: 4px 10px;">16.6715 uT</td></tr>
+                        <tr><td style="border: 1px solid #cccccc; padding: 4px 10px;">5</td><td style="border: 1px solid #cccccc; padding: 4px 10px;">8.6161 uT</td></tr>
+                        <tr><td style="border: 1px solid #cccccc; padding: 4px 10px;">10</td><td style="border: 1px solid #cccccc; padding: 4px 10px;">8.5857 uT</td></tr>
+                        <tr><td style="border: 1px solid #cccccc; padding: 4px 10px;">50</td><td style="border: 1px solid #cccccc; padding: 4px 10px;">8.5777 uT</td></tr>
+                        <tr><td style="border: 1px solid #cccccc; padding: 4px 10px;">100</td><td style="border: 1px solid #cccccc; padding: 4px 10px;">8.5775 uT</td></tr>
+                        <tr><td style="border: 1px solid #cccccc; padding: 4px 10px;">500</td><td style="border: 1px solid #cccccc; padding: 4px 10px;">8.5774 uT</td></tr>
+                        <tr><td style="border: 1px solid #cccccc; padding: 4px 10px;">1000</td><td style="border: 1px solid #cccccc; padding: 4px 10px;">8.5774 uT</td></tr>
+                        <tr><td style="border: 1px solid #cccccc; padding: 4px 10px;">5000</td><td style="border: 1px solid #cccccc; padding: 4px 10px;">8.5774 uT</td></tr>
+                    </tbody>
+                </table>
+                <p style="margin: 10px 0 0 0; font-size: 13px; color: #444444;">As we reach around a step count of n = 500 steps, the value of B converges (within 5 sig-figs) to 8.5774 uT.</p>
+            </div>
+
+            <button class="toggle-btn" onclick="toggleCode('code_a3', this)">Show Python Code</button>
+<pre id="code_a3" class="code-box" style="display: none;">import numpy as np
+
+#Parameters
+u0 = 1.257*10**-6   #Tesla m**2/A
+I = 1.5             #Amps
+L = 0.10            #meters (10cm)
+a = 0.03            #meters (3 cm)
+
+x_a = -L/2
+x_b = L/2
+
+# Array with the different number of steps (n)
+steps = [1, 5, 10, 50, 100, 500, 1000, 5000]
+
+  # This for loop allows us to iterate the calculation over again for each value of n
+for n in steps:
+            #Calculate delta_x
+  dx = (x_b - x_a)/n  # Delta X ( change in x )
+  B = 0.0             # Tell computation where to start for initial value of B before summation for each loop
+  
+  # (midpoint) Riemann Sum for loop
+  for i in range(n):
+    x = x_a + (i + 0.5) * dx                                            # establish midpoint
+    f_x = ((u0 * I * a) / (4 * np.pi)) * (1 / ((a**2 + x**2) ** (3/2))) # where f_x = B -->; formula to calculate magnetic field strength given the fixed parameters.
+    B += f_x * dx                                                       # add each nth value to the value for B
+    
+    #Since B is in Teslas, convert to microTeslas
+  B_uT = B * 10**6
+  
+  # Print statement within the first for loop to print for each n-value iteration.
+  print(f"{n} steps -->; B = {B_uT:.4f} uT") #use f-string to allow print statement to contain evaluated expressions / assignment values, .4f allowing computation to output float value with 4 trailing decimal places
+  
+print("\n\nAs we reach around a step count of n = 500 steps,\nthe value of B converges (within 5 sig-figs) to 8.5774 uT")</pre>
+        </div>
+        
+        <div class="assignment-box" id="a4">
+            <h2>Assignment 4: Space Elevator Cable Tension</h2>
+            <p>To test whether a 144,000 km space elevator (located somewhere on the equator of earth) is physically possible, I split the elevator tower into 5,000 blocks and summed Earth's gravitational forces against the outward centrifugal force starting from the top down to the ground. Tension peaks at geostationary orbit (35,786 km). A steel structure hits 383.85 GPa and fails above its 5 GPa limit, while a theoretical structure made of ideal carbon nanotubes peak at 63.17 GPa—under their 130 GPa limit.</p>
+            <p class="link-row"><a class="file-btn" href="assignments/a4/assignment4.py" target="_blank">Code (.py)</a> <a class="file-btn" href="assignments/a4/assignment4_plot.png" target="_blank">Plot (.png)</a></p>
+            <div class="plot-row"><div class="plot-box"><img src="assignments/a4/assignment4_plot.png" alt="Space Elevator Tension vs. Altitude" /><p class="caption">Space Elevator Tension vs. Altitude</p></div></div>
+            
+            <button class="toggle-btn" onclick="toggleCode('code_a4', this)">Show Python Code</button>
+<pre id="code_a4" class="code-box" style="display: none;">import numpy as np
+import matplotlib.pyplot as plt
+
+def forces(tot_h, n, area, density):
+    dh = tot_h / n
+    volume = area * dh
+    m = volume * density
+
+    r_e = 6371 * 1000
+    G = 6.6743e-11
+    m_e = 5.972e24
+    period = 86164.0
+    omega = (2 * np.pi) / period
+
+    h = np.zeros(n)
+    h[0] = tot_h - (dh/2)
+    for i in range(1, n):
+        h[i] = h[i - 1] - dh
+
+    r = r_e + h
+    g = (G * m_e) / (r**2)
+    W = m * g
+    C = m * (omega**2) * r
+    
+    F_net = W - C
+    
+    F = np.zeros(n)
+    F[0] = F_net[0]
+    for i in range(1, n):
+        F[i] = F[i - 1] + F_net[i]
+
+    return h, F
+
+# Parameters
+n = 5000
+#tot_h = 1 * 1000
+#tot_h = 10000 * 1000
+tot_h = 144000 * 1000
+area = 1.0
+density = 7900.0
+
+h, F = forces(tot_h, n, area, density)
+
+F_kN = F / 1e3
+h_km = h / 1e3
+
+print(f"\n\nTotal force of block tower on the ground (- meaning downwards): {F[0] / 1e3:.2e} kN ({F[0] / 1e6:.2e} MN)")
+
+plt.figure(figsize=(9, 7))
+
+plt.plot(h_km, F_kN)
+
+plt.title("Vertical Force vs. Height", fontsize = 16)
+plt.xlabel("Height from Earth's Surface (km)", fontsize = 16)
+plt.ylabel("Force (kN)", fontsize = 16)
+plt.grid(True)
+plt.show()
+plt.tight_layout()
+
+print(f"\n\nWhen the height is 1000 km, the plot looks like a linearly decreasing function.")
+print(f"\n\nWhen the height is 10000 km, the plot starts to curve and trend horizontally as the force decreases due to the inverse square law for gravitational force while in competition with the positive centrifugal forces.")
+print(f"\n\nWhen the height is 144000 km, the plot looks somewhat parabolic and the force approaches zero as the negative gravitational force becomes counteracted by the positive centrifugal force due to the rotation of Earth.")
+
+# Part 4
+
+# Material: Steel
+density_steel = 7900.0  # kg/m^3
+max_tensile_steel = 5e9  # 5 GPa in Pa
+
+h_steel, F_steel = forces(tot_h, n, area, density_steel)
+min_F_steel = np.min(F_steel)
+max_F_steel = abs(min_F_steel)
+max_stress_steel = max_F_steel / area  # Stress = Force / Area
+
+print("\n\nFor a tower made of Steel")
+print(f"Force on ground: {F_steel[-1]:.2e} N")
+print(f"Maximum tensile force: {max_F_steel:.2e} N")
+print(f"Maximum stress: {max_stress_steel / 1e9:.2f} GPa")
+print(f"Strong enough?: Is {max_stress_steel:.2e} < or = {max_tensile_steel:.2e}?\n\n    No. (Max: 5.0 GPa)\n\n")
+
+
+# Material: Carbon Nanotubes
+density_c = 1300.0    # kg/m^3
+max_tensile_c = 130e9  # 130 GPa in Pa
+
+h_c, F_c = forces(tot_h, n, area, density_c)
+min_F_c = np.min(F_c)
+max_force_c = abs(min_F_c)
+max_stress_c = max_force_c / area
+
+print("\nFor a tower made of Carbon nanotubes")
+print(f"Force at the ground: {F_c[-1]:.2e} N")
+print(f"Maximum tensile force magnitude: {max_force_c:.2e} N")
+print(f"Maximum stress: {max_stress_c / 1e9:.2f} GPa")
+print(f"Strong enough? Is {max_stress_c:.2e} < or = {max_tensile_c:.2e}? (Max: 130 GPa)\n\n    Yes, in theory.\n\nHowever, this material would be difficult to manufacture in mass, and producing the bulk material without internal defects would be nearly impossible with current technology.")
+
+
+</pre>
+        </div>
+        
+        <div class="assignment-box" id="a5">
+            <h2>Assignment 5: Euler Method Free-Fall with Air Resistance</h2>
+            <p>Using the Euler method (dt = 0.1 s) with quadratic air drag (Cd = 0.47, air density 1.167 kg/m^3), I simulated dropping an NBA basketball and a 13 lb bowling ball from 2,000 ft off Cable Mountain. The lighter basketball reaches terminal velocity (~22.3 m/s) quickly and takes 29.10 s to land, while the denser bowling ball lands in 13.20 s.</p>
+            <p class="link-row"><a class="file-btn" href="assignments/a5/assignment5.py" target="_blank">Code (.py)</a> <a class="file-btn" href="assignments/a5/Basket Ball Plot of Pos&Vel vs Time.pdf" target="_blank">Basketball Plot (PDF)</a> <a class="file-btn" href="assignments/a5/Bowling Ball Plot of Pos&Vel vs Time.pdf" target="_blank">Bowling Ball Plot (PDF)</a> <a class="file-btn" href="assignments/a5/Extra Plot for Acceleration vs Time for BasketBall.pdf" target="_blank">Basketball Accel (PDF)</a> <a class="file-btn" href="assignments/a5/Extra Plot for Acceleration vs Time for BowlingBall.pdf" target="_blank">Bowling Ball Accel (PDF)</a></p>
+            <div class="plot-row"><div class="plot-box"><img src="assignments/a5/basketball_pos_vel.png" alt="Basketball Position & Velocity vs. Time" /><p class="caption">Basketball Position & Velocity vs. Time</p></div><div class="plot-box"><img src="assignments/a5/bowlingball_pos_vel.png" alt="Bowling Ball Position & Velocity vs. Time" /><p class="caption">Bowling Ball Position & Velocity vs. Time</p></div><div class="plot-box"><img src="assignments/a5/basketball_accel.png" alt="Basketball Acceleration vs. Time" /><p class="caption">Basketball Acceleration vs. Time</p></div><div class="plot-box"><img src="assignments/a5/bowlingball_accel.png" alt="Bowling Ball Acceleration vs. Time" /><p class="caption">Bowling Ball Acceleration vs. Time</p></div></div>
+            
+            <button class="toggle-btn" onclick="toggleCode('code_a5', this)">Show Python Code</button>
+<pre id="code_a5" class="code-box" style="display: none;">import numpy as np
+import matplotlib.pyplot as plt
+from scipy.integrate import *
+
+def drop(h_i, dt, m, C_d, r, A, rho):
+    # Initial conditions
+    t = 0.0
+    y = h_i
+    v = 0.0
+    g = -9.81
+    a = g
+    
+    t_values = [t]
+    y_values = [y]
+    v_values = [v]
+    a_values = [a]
+    
+    while y >; 0:
+      
+      #Acceleration due to drag
+      F_d = 0.5 * rho * v**2 * A * C_d / m
+      
+      # Net Acceleration g + F_d
+      a = g + F_d # Newton's second law
+      
+      y = y + v * dt
+      v = v + a * dt
+      t = t + dt
+      
+      t_values.append(t)
+      y_values.append(y)
+      v_values.append(v)
+      a_values.append(a)
+  
+      print(f"t:{t:.2f},    y:{y:.2f},     v:{v:.2f}")
+    
+    print(f"The ball hit the ground at approximately {t:.2f} seconds")
+    return t_values, y_values, v_values, a_values
+    
+def plot_drop(t_values, y_values, v_values, a_values, object_name, h_i):
+    
+    # Figure 1: Position and Velocity
+    fig1, (ax1, ax2) = plt.subplots(2, 1, sharex=True, figsize=(11, 7), dpi=200)
+    fig1.suptitle(f"Height & Velocity of a {object_name} dropped from Cable Mountain", fontsize=14,fontweight="bold")
+
+    # Top: Position
+    ax1.set_title("Vertical Height over Time", fontsize=16)
+    ax1.plot(t_values, y_values, color="blue")
+    ax1.set_ylabel("Position ($m$)")
+    ax1.set_xlim(0, max(t_values) + 0.1)
+    #ax1.set_ylim(0, h_i + (h_i / 100))
+    ax1.grid()
+
+    # Bottom: Velocity
+    ax2.set_title("Vertical Speed over Time", fontsize=16)
+    ax2.plot(t_values, v_values, "-", color="green")
+    ax2.set_xlabel("Time ($s$)") 
+    ax2.set_ylabel("Velocity ($m/s$)")
+    ax2.grid()
+    
+    fig1.tight_layout()
+
+    # Optional plot for Acceleration (Figure 2 & 4)
+
+    fig2 = plt.figure(figsize=(8, 4), dpi = 200)
+    plt.suptitle(f"Acceleration of a {object_name} dropped from Cable Mountain", fontsize=10, fontweight="bold")
+    
+    plt.title("Vertical Acceleration over Time", fontsize=10)
+    plt.plot(t_values, a_values, "-", color="red")
+    plt.xlabel("Time ($s$)")
+    plt.ylabel("Acceleration ($m/s^2$)")
+    plt.grid()
+    
+    fig2.tight_layout()
+    plt.show()
+    
+##
+# Constant Values
+
+C_d = 0.47             # drag coefficient for a sphere
+h_i_feet = 2000.0      # initial height (feet)
+h_i = h_i_feet / 3.281 # initial height (meters)
+dt  = 0.1              # time step (seconds)
+rho = 1.167            # air density (kg/m^3)
+
+##
+# Parameters for the NBA Basketball
+
+m_bb_lb = 1.375           # mass (pounds)
+m_bb = m_bb_lb / 2.205    # mass (kilograms)
+r_bb = 0.12                # radius (meters)
+A_bb = np.pi * r_bb**2     # cross-sectional area (meters^2)
+bb_string = (f"{m_bb_lb} lb Basket Ball")
+
+print("NBA Basketball")
+
+t_bb, y_bb, v_bb, a_bb = drop(h_i, dt, m_bb, C_d, r_bb, A_bb, rho)
+plot_drop(t_bb, y_bb, v_bb, a_bb, bb_string, h_i)
+
+##
+# Parameters for the bowling ball
+
+m_bwl_lbs = 13.0            # mass (pounds)
+m_bwl = m_bwl_lbs / 2.205   # mass (kilograms)
+r_bwl_i = 8.5/2             # radius in inches - 8.5 inch diameter
+r_bwl = r_bwl_i/39.37       # radius (meters) 
+A_bwl = np.pi * r_bwl**2    # cross-sectional area (meters^2)
+
+bwl_string = (f"{m_bwl_lbs} lb Bowling Ball")
+print(f"\n{m_bwl_lbs} lb Bowling Ball")
+
+t_bwl, y_bwl, v_bwl, a_bwl = drop(h_i, dt, m_bwl, C_d, r_bwl, A_bwl, rho)
+plot_drop(t_bwl, y_bwl, v_bwl, a_bwl, bwl_string, h_i)</pre>
+        </div>
+        
+        <div class="assignment-box" id="a6">
+            <h2>Assignment 6: 50 km Stratospheric Drop (Variable Air Density)</h2>
+            <p>Extending the Euler drag model to a 50 km high-altitude drop required importing an atmospheric model (atmosphere.py) that updates air density with height. Because the upper stratosphere is so thin, both balls accelerate to supersonic speeds (365.24 m/s for the basketball; 565.66 m/s for the bowling ball) before the denser lower air slows them down before landing at 689.70 seconds and 225.40 seconds respectively.</p>
+            <p class="link-row"><a class="file-btn" href="assignments/a6/assignment6.py" target="_blank">Code (.py)</a> <a class="file-btn" href="assignments/a6/atmosphere.py" target="_blank">Atmosphere Module (.py)</a> <a class="file-btn" href="assignments/a6/BasketBall.pdf" target="_blank">Basketball Plot (PDF)</a> <a class="file-btn" href="assignments/a6/BowlingBall.pdf" target="_blank">Bowling Ball Plot (PDF)</a></p>
+            <div class="plot-row"><div class="plot-box"><img src="assignments/a6/basketball_stratosphere.png" alt="50 km Stratospheric Drop — NBA Basketball" /><p class="caption">50 km Stratospheric Drop — NBA Basketball</p></div><div class="plot-box"><img src="assignments/a6/bowlingball_stratosphere.png" alt="50 km Stratospheric Drop — 13 lb Bowling Ball" /><p class="caption">50 km Stratospheric Drop — 13 lb Bowling Ball</p></div></div>
+            
+            <button class="toggle-btn" onclick="toggleCode('code_a6', this)">Show Python Code</button>
+<pre id="code_a6" class="code-box" style="display: none;">import numpy as np
+import matplotlib.pyplot as plt
+from atmosphere import air_properties
+
+def drop(h, dt, m, C_d, r, A, object_name="object"):
+    # Initial conditions
+    t = 0.0
+    y = h  # Assign y to the starting height h
+    v = 0.0
+    g = -9.81
+    a = g
+    
+    # Call initial atmosphere variables with starting y value for height
+    T_Celcius, p, density = air_properties(y)
+
+    capacity = 1000
+    
+    t_values = np.zeros(1000)
+    y_values = np.zeros(1000)
+    v_values = np.zeros(1000)
+    a_values = np.zeros(1000)
+    d_values = np.zeros(1000)
+  
+    i = 0
+    while y >; 0:
+        # Update atmospheric properties based on current height y
+        T_Celcius, p, density = air_properties(y)
+      
+        # Acceleration due to drag
+        F_d = 0.5 * density * v**2 * A * C_d # Drag Force
+        a_d = F_d / m # Force = m*a, so we solve for a to obtain the acceleraion value due to drag.
+      
+        # Conditional net acceleration
+        if v < 0:
+            a = g + a_d
+        else:
+            a = g - a_d
+      
+        y = y + v * dt
+        v = v + a * dt
+        t = t + dt
+      
+        i += 1
+        
+        if i >;= capacity: # will double the number of zeros within each array if needed.
+            # np.pad adds more zeros/positions within the array 
+            ## ie: numpy.pad(array, pad_width, mode='constant'
+            ### Where pad_width represents the quantity of array positions added to the end of the array. 
+            ### and mode='constant' being the default value which fills those new positions with zeros
+            t_values = np.pad(t_values, (0, capacity), mode='constant')
+            y_values = np.pad(y_values, (0, capacity), mode='constant')
+            v_values = np.pad(v_values, (0, capacity), mode='constant')
+            a_values = np.pad(a_values, (0, capacity), mode='constant')
+            d_values = np.pad(d_values, (0, capacity), mode='constant')
+            capacity *= 2
+        
+        t_values[i] = t
+        y_values[i] = y
+        v_values[i] = v
+        a_values[i] = a
+        d_values[i] = density
+    
+    #Array slicing -->; used to truncate the array and remove any unused zeros at the end of the array
+    t_values = t_values[:i + 1]   #:i+1 is needed to stop at array position i PLUS 1 more position since python won't include the final array position otherwise.
+    y_values = y_values[:i + 1]
+    v_values = v_values[:i + 1]
+    a_values = a_values[:i + 1]
+    # d_values = d_values[:i + 1]
+    
+    print(f"\n         Number of time steps: {len(t_values)}")
+    
+    print(f"\nThe {object_name} hit the ground at approximately {t:.2f} seconds")
+    return t_values, y_values, v_values, a_values
+    
+    
+def plot_drop(t_values, y_values, v_values, a_values, object_name, h):
+    h_km = h / 1000.0  # Compute height in kilometers
+    
+    # Figure 1: Position and Velocity
+    fig1, (ax1, ax2) = plt.subplots(2, 1, sharex=True, figsize=(11, 7), dpi=200)
+    fig1.suptitle(f"Height & Velocity of a {object_name} dropped from {h_km:.0f} kilometers", fontsize=14, fontweight="bold")
+
+    # Top: Position (converted to km)
+    ax1.set_title("Vertical Height over Time", fontsize=16)
+    ax1.plot(t_values, np.array(y_values) / 1000, color="blue")
+    ax1.set_ylabel("Position ($km$)")
+    ax1.set_xlim(0, max(t_values))
+    ax1.grid(True)
+
+    # Bottom: Velocity
+    ax2.set_title("Vertical Speed over Time", fontsize=16)
+    ax2.plot(t_values, v_values, "-", color="green")
+    ax2.set_xlabel("Time ($s$)") 
+    ax2.set_ylabel("Velocity ($m/s$)")
+    ax2.grid(True)
+    
+    fig1.tight_layout()
+    plt.show()
+
+# Constants
+C_d = 0.45             # Drag coefficient for a sphere
+h_i = 50_000     # Initial height (meters)
+dt = 0.1               # Time step (seconds)
+
+# NBA BasketballParameters
+m_bb_lb = 1.375           # Mass (pounds)
+m_bb = m_bb_lb / 2.205    # Mass (kilograms)
+r_bb = 0.12               # Radius (meters)
+A_bb = np.pi * r_bb**2    # Cross-sectional area (meters^2)
+bb_string = f"{m_bb_lb} lb Basketball"
+
+print("\n##NBA Basketball##")
+
+t_bb, y_bb, v_bb, a_bb = drop(h_i, dt, m_bb, C_d, r_bb, A_bb, object_name=bb_string)
+plot_drop(t_bb, y_bb, v_bb, a_bb, bb_string, h_i)
+
+# Find minimum velocity (maximum downward speed)
+min_velocity_bb = np.argmin(v_bb)
+max_speed_bb = -v_bb[min_velocity_bb]
+t_max_speed_bb = t_bb[min_velocity_bb]
+
+print(f"\nMax speed of the {bb_string} = {max_speed_bb:.2f} m/s")
+print(f"\nThe {bb_string} reached its maximum speed at: {t_max_speed_bb:.2f} seconds")
+
+# Bowling Ball Parameters
+m_bwl_lbs = 13.0           # Mass (pounds)
+m_bwl = m_bwl_lbs / 2.205  # Mass (kilograms)
+r_bwl_i = 8.5 / 2          # Radius in inches - 8.5 inch diameter
+r_bwl = r_bwl_i / 39.37    # Radius (meters) 
+A_bwl = np.pi * r_bwl**2   # Cross-sectional area (meters^2)
+
+bwl_string = f"{m_bwl_lbs} lb Bowling Ball"
+print(f"\n##{bwl_string}##")
+
+t_bwl, y_bwl, v_bwl, a_bwl = drop(h_i, dt, m_bwl, C_d, r_bwl, A_bwl, object_name=bwl_string)
+plot_drop(t_bwl, y_bwl, v_bwl, a_bwl, bwl_string, h_i)
+
+# Find minimum velocity (maximum downward speed)
+min_velocity_bwl = np.argmin(v_bwl)
+max_speed_bwl = -v_bwl[min_velocity_bwl]
+t_max_speed_bwl = t_bwl[min_velocity_bwl]
+
+print(f"\nMax speed of the {bwl_string} = {max_speed_bwl:.2f} m/s")
+print(f"\nThe {bwl_string} reached its maximum speed at: {t_max_speed_bwl:.2f} seconds")</pre>
+        </div>
+        
+        <div class="assignment-box" id="a7">
+            <h2>Assignment 7: Monte Carlo Nuclear Decay Chain</h2>
+            <p>Instead of solving a deterministic decay equation, this script models radioactive decay as a random process for 1,000 parent nuclei decaying into daughter and granddaughter isotopes (lambda = 1.0 s^-1, dt = 0.01 s). The simulated parent curve closely tracks the theoretical exponential N0*exp(-lambda*t) with an expected half-life of 0.693 s.</p>
+            <p class="link-row"><a class="file-btn" href="assignments/a7/assignment7.py" target="_blank">Code (.py)</a> <a class="file-btn" href="assignments/a7/assignment7_plot.png" target="_blank">Plot (.png)</a></p>
+            <div class="plot-row"><div class="plot-box"><img src="assignments/a7/assignment7_plot.png" alt="Monte Carlo Nuclear Decay Chain" /><p class="caption">Monte Carlo Nuclear Decay Chain</p></div></div>
+            
+            <button class="toggle-btn" onclick="toggleCode('code_a7', this)">Show Python Code</button>
+<pre id="code_a7" class="code-box" style="display: none;">import numpy as np
+import matplotlib.pyplot as plt
+
+def nuclear_decay(N_p_initial, lam_p, lam_d, dt, t_max):
+    times = np.arange(0, t_max, dt)
+    
+    # Arrays to hold the history of N_p and N_d for plotting
+    N_p_arr = np.zeros(len(times))
+    N_d_arr = np.zeros(len(times))
+    N_g_arr = np.zeros(len(times)) 
+    
+    N_p = N_p_initial
+    N_d = 0
+    N_g = 0  
+    p_p = lam_p * dt
+    p_d = lam_d * dt
+    
+    for i in range(len(times)):
+        # Record the values at the current time step
+        N_p_arr[i] = N_p
+        N_d_arr[i] = N_d
+        N_g_arr[i] = N_g 
+        
+        p_decays = 0
+        d_decays = 0
+        
+        # Generate probabilities for each currently existing parent nucleus
+        for o in range(int(N_p)):
+            r = np.random.rand()
+            if r < p_p:
+                p_decays += 1
+                
+        for q in range(int(N_d)):
+            r = np.random.rand()
+            if r < p_d:
+                d_decays += 1
+        # Nuclei counts update
+        N_p -= p_decays
+        N_d += p_decays - d_decays
+        N_g += d_decays
+        print(N_p, N_d, N_g)  # Print the current counts of parent, daughter, and granddaughter nuclei
+
+    return times, N_p_arr, N_d_arr, N_g_arr
+
+# Parameters from the assignment instructions
+N_p_initial = 1000  # initial parent nuclei
+lam_p = 1.0         # Decay constant (lambda) = 1 sec^-1\
+lam_d = 1           # Decay constant (lambda) = 0.5 sec^-1
+dt = 0.01           # Time step = 0.01 sec
+t_max = 6.0         # Total simulation time = 6 sec
+
+times, N_p_mc, N_d_mc, N_g_mc = nuclear_decay(N_p_initial, lam_p, lam_d, dt, t_max)
+
+# Expected half-life and the theoretical curve
+half_life = np.log(2) / lam_p
+N_p_theoretical = N_p_initial * np.exp(-lam_p * times)
+
+print(f"Expected half-life: {half_life:.3f} seconds")
+
+# Plotting the results
+fig, ax = plt.subplots(figsize=(8, 6))
+
+ax.plot(times, N_p_mc, label='Number of Parent Nuclei $N_p$', color='blue')
+ax.plot(times, N_d_mc, label='Number of Daughter Nuclei $N_d$', color='red')
+ax.plot(times, N_g_mc, label='Number of Granddaughter Nuclei $N_g$', color='green')
+ax.plot(times, N_p_theoretical, label='Expected $N_p(t) = N_de^{-\lambda t}$', color='black', linestyle='--')
+
+ax.set_xlabel("Time ($s$)", fontsize=12, fontweight='bold')
+ax.set_ylabel("Number of Nuclei", fontsize=12, fontweight='bold')
+ax.set_title("Nuclear Decay Simulation", fontsize=14, fontweight='bold')
+ax.grid()
+ax.legend()
+
+plt.show()</pre>
+        </div>
+        
+        <div class="assignment-box" id="a8">
+            <h2>Assignment 8: Loading & Curve Fitting Experimental Data</h2>
+            <p>In this Jupyter Notebook, I loaded real Vernier lab datasets from Excel using Pandas and fit nonlinear models with scipy.optimize.curve_fit. For Ba-137 radioactive decay, the fit gave a half-life of 150.66 s (within 1.6% of the accepted 153.1 s). For the damped mass-spring oscillator, the 5-parameter fit recovered omega = 9.580 rad/s and damping lambda = 0.0530 s^-1.</p>
+            <p class="link-row"><a class="file-btn" href="assignments/a8/assignment8.html" target="_blank">Notebook (HTML)</a> <a class="file-btn" href="assignments/a8/assignment8.ipynb" target="_blank">Raw Notebook (.ipynb)</a> <a class="file-btn" href="assignments/a8/Experimental_Data.xlsx" target="_blank">Excel Data (.xlsx)</a></p>
+            <div class="plot-row"><div class="plot-box"><img src="assignments/a8/a8_plot_1.png" alt="Ba-137 Radioactive Decay: Experimental Data vs. Curve Fit" /><p class="caption">Ba-137 Radioactive Decay: Experimental Data vs. Curve Fit</p></div><div class="plot-box"><img src="assignments/a8/a8_plot_4.png" alt="Damped Harmonic Oscillator: Height vs. Fitted Curve" /><p class="caption">Damped Harmonic Oscillator: Height vs. Fitted Curve</p></div></div>
+            
+            
+        </div>
+        
+        <div class="assignment-box" id="a9">
+            <h2>Assignment 9: Root Finding — Projectile Motion over Hills</h2>
+            <p>Using Brent's root-finding method (scipy.optimize.root_scalar), this notebook finds where a projectile intersects sinusoidal hills (h = 10 m, w = 15 m). At 15 m/s and 65 degrees it lands at (5.20 m, 7.86 m). Varying launch speed and angle reveals sharp jumps in landing range every time a trajectory barely clears a hill crest (such as 16 to 17 m/s or 61 to 62 degrees).</p>
+            <p class="link-row"><a class="file-btn" href="assignments/a9/assignment9.html" target="_blank">Notebook (HTML)</a> <a class="file-btn" href="assignments/a9/assignment9.ipynb" target="_blank">Raw Notebook (.ipynb)</a></p>
+            <div class="plot-row"><div class="plot-box"><img src="assignments/a9/a9_plot_0.png" alt="Baseline projectile trajectory over sinusoidal hills (15 m/s, 65 deg)" /><p class="caption">Baseline projectile trajectory over sinusoidal hills (15 m/s, 65 deg)</p></div><div class="plot-box"><img src="assignments/a9/a9_plot_1.png" alt="Landing distance & height vs. initial velocity (1 to 25 m/s at 65 deg)" /><p class="caption">Landing distance & height vs. initial velocity (1 to 25 m/s at 65 deg)</p></div><div class="plot-box"><img src="assignments/a9/a9_plot_2.png" alt="All trajectories for varied initial velocities (1 to 25 m/s at 65 deg)" /><p class="caption">All trajectories for varied initial velocities (1 to 25 m/s at 65 deg)</p></div><div class="plot-box"><img src="assignments/a9/a9_plot_3.png" alt="Landing distance & height vs. launch angle (10 to 89 deg at 20 m/s)" /><p class="caption">Landing distance & height vs. launch angle (10 to 89 deg at 20 m/s)</p></div><div class="plot-box"><img src="assignments/a9/a9_plot_4.png" alt="All trajectories for varied launch angles (10 to 89 deg at 20 m/s)" /><p class="caption">All trajectories for varied launch angles (10 to 89 deg at 20 m/s)</p></div></div>
+            
+            <div class="slider-box">
+                <p><b>Interactive Projectile Trajectory Slider (JavaScript):</b></p>
+                <p style="margin: 6px 0;">
+                    Initial Speed (v): <b><span id="vVal">15</span> m/s</b>
+                    <input type="range" id="vSlider" min="1" max="25" value="15" step="1" oninput="drawProjectile()" />
+                    &nbsp;&nbsp;
+                    Launch Angle (&theta;): <b><span id="thetaVal">65</span>&deg;</b>
+                    <input type="range" id="thetaSlider" min="10" max="89" value="65" step="1" oninput="drawProjectile()" />
+                </p>
+                <p id="landingReadout" style="margin: 6px 0; font-size: 13.5px;"></p>
+                <canvas id="hillsCanvas" width="760" height="280" style="max-width: 100%; height: auto; background: white; border: 1px solid #cccccc;"></canvas>
+            </div>
+            
+        
+        </div>
+        
+
+            
+            <div class="assignment-box" id="final-project">
+                <h2>Final Project: Suborbital Rocket Ascent &amp; Design Tradeoff Analysis</h2>
+                <p>
+                    For my final project, I built a vertical rocket ascent simulation to evaluate the flight
+                    dynamics and design tradeoffs required to reach the 100 km Karman line. The model
+                    tracks altitude, velocity, the mass of the rocket fuel as it is spent, aerodynamic drag, and dynamic pressure
+                    (Max-Q) through the atmosphere. Comparing 80%, 100%, and 120% thrust settings highlights the
+                    tradeoff between reaching 100 km faster and keeping peak aerodynamic loads manageable, while
+                    the payload-propellant sweep maps out the minimum fuel needed to cross the 100 km
+                    outer edge of earth's atmosphere across different payload masses.
+                </p>
+                <p>
+                    All of the Python source code and analysis files for this project are hosted on GitHub:
+                </p>
+                <p class="link-row"><a class="file-btn" href="https://github.com/bryantelvington-design/Assignment10_PHYS_220.git" target="_blank" rel="noopener">GitHub Repository (Code & Analysis)</a> <a class="file-btn" href="assignments/final_project/baseline_flight.png" target="_blank">Baseline Flight (.png)</a> <a class="file-btn" href="assignments/final_project/thrust_comparison.png" target="_blank">Thrust Comparison (.png)</a> <a class="file-btn" href="assignments/final_project/payload_propellant_sweep.png" target="_blank">Design Sweep (.png)</a></p>
+                <div class="plot-row"><div class="plot-box"><img src="assignments/final_project/baseline_flight.png" alt="Baseline Flight Profile: Altitude, Velocity, Forces, and Dynamic Pressure (Max-Q)" /><p class="caption">Baseline Flight Profile: Altitude, Velocity, Forces, and Dynamic Pressure (Max-Q)</p></div><div class="plot-box"><img src="assignments/final_project/thrust_comparison.png" alt="Thrust Setting Comparison (80%, 100%, 120%): Time to 100 km vs. Max-Q Tradeoff" /><p class="caption">Thrust Setting Comparison (80%, 100%, 120%): Time to 100 km vs. Max-Q Tradeoff</p></div><div class="plot-box"><img src="assignments/final_project/payload_propellant_sweep.png" alt="Payload vs. Initial Propellant Mass Design Sweep with 100 km Threshold" /><p class="caption">Payload vs. Initial Propellant Mass Design Sweep with 100 km Threshold</p></div></div>
+            </div>
+    
+
+        </section>
+    </div>
+
+    <footer>
+        Created for Physics 220, Fall 2026 at Francis Marion University
+    </footer>
+
+    <script>
+        // Toggle showing or hiding a Python code block
+        function toggleCode(elementId, button) {
+            let box = document.getElementById(elementId);
+            if (box.style.display === "none") {
+                box.style.display = "block";
+                button.innerHTML = "Hide Python Code";
+            } else {
+                box.style.display = "none";
+                button.innerHTML = "Show Python Code";
+            }
+        }
+
+        // Interactive projectile motion over sinusoidal hills (Assignment 9)
+        function drawProjectile() {
+            let v0 = Number(document.getElementById("vSlider").value);
+            let deg = Number(document.getElementById("thetaSlider").value);
+            document.getElementById("vVal").innerHTML = v0;
+            document.getElementById("thetaVal").innerHTML = deg;
+
+            let h = 10;
+            let w = 15;
+            let g = 9.8;
+            let rad = deg * Math.PI / 180;
+            let vx = v0 * Math.cos(rad);
+            let vy = v0 * Math.sin(rad);
+
+            function ground(x) {
+                return (h / 2) * (1 - Math.cos(2 * Math.PI * x / w));
+            }
+            function proj(x) {
+                return (vy / vx) * x - (g / (2 * vx * vx)) * x * x;
+            }
+
+            // Find first intersection (landing point) using simple bracketing + bisection
+            let landX = 0;
+            let prevX = 0.05;
+            let prevDiff = proj(prevX) - ground(prevX);
+            for (let x = 0.1; x <= 100; x += 0.05) {
+                let diff = proj(x) - ground(x);
+                if (prevDiff >= 0 && diff <= 0) {
+                    let lo = prevX;
+                    let hi = x;
+                    for (let k = 0; k < 25; k++) {
+                        let mid = (lo + hi) / 2;
+                        if (proj(mid) - ground(mid) > 0) lo = mid;
+                        else hi = mid;
+                    }
+                    landX = (lo + hi) / 2;
+                    break;
+                }
+                prevX = x;
+                prevDiff = diff;
+            }
+            let landY = ground(landX);
+            document.getElementById("landingReadout").innerHTML =
+                "Landing Position: <b>x = " + landX.toFixed(2) + " m, y = " + landY.toFixed(2) + " m</b>";
+
+            // Draw on canvas
+            let canvas = document.getElementById("hillsCanvas");
+            let ctx = canvas.getContext("2d");
+            let W = canvas.width;
+            let H = canvas.height;
+            ctx.clearRect(0, 0, W, H);
+
+            let maxX = Math.max(60, Math.ceil((landX + 10) / 10) * 10);
+            let maxY = 35;
+            let padL = 42, padR = 16, padT = 16, padB = 28;
+            let pw = W - padL - padR;
+            let ph = H - padT - padB;
+
+            function toX(x) { return padL + (x / maxX) * pw; }
+            function toY(y) { return padT + ph * (1 - y / maxY); }
+
+            // Grid lines
+            ctx.strokeStyle = "#e0e0e0";
+            ctx.lineWidth = 1;
+            ctx.fillStyle = "#555555";
+            ctx.font = "11px Arial";
+            for (let y = 0; y <= 30; y += 10) {
+                ctx.beginPath();
+                ctx.moveTo(padL, toY(y));
+                ctx.lineTo(W - padR, toY(y));
+                ctx.stroke();
+                ctx.fillText(y + " m", 6, toY(y) + 4);
+            }
+            for (let x = 0; x <= maxX; x += 10) {
+                ctx.fillText(x + "m", toX(x) - 8, H - 8);
+            }
+
+            // Draw hills
+            ctx.fillStyle = "#d9f2d9";
+            ctx.strokeStyle = "#228b22";
+            ctx.lineWidth = 2;
+            ctx.beginPath();
+            ctx.moveTo(toX(0), toY(0));
+            for (let i = 0; i <= 300; i++) {
+                let x = maxX * i / 300;
+                ctx.lineTo(toX(x), toY(ground(x)));
+            }
+            ctx.lineTo(toX(maxX), toY(0));
+            ctx.closePath();
+            ctx.fill();
+            ctx.stroke();
+
+            // Draw projectile trajectory
+            ctx.strokeStyle = "rgb(150, 0, 0)";
+            ctx.lineWidth = 2.5;
+            ctx.beginPath();
+            for (let i = 0; i <= 200; i++) {
+                let x = landX * i / 200;
+                let y = proj(x);
+                if (i === 0) ctx.moveTo(toX(x), toY(y));
+                else ctx.lineTo(toX(x), toY(y));
+            }
+            ctx.stroke();
+
+            // Landing dot
+            ctx.fillStyle = "rgb(150, 0, 0)";
+            ctx.beginPath();
+            ctx.arc(toX(landX), toY(landY), 5, 0, Math.PI * 2);
+            ctx.fill();
+        }
+
+        window.onload = function() {
+            drawProjectile();
+        };
+    </script>
+</body>
+</html>
